@@ -1,6 +1,6 @@
 THIRD-PARTY NOTICES
 NFSHP2 PU Track Converter contains the following third-party software. All of it is
-compiled into nfspu_tracks.exe; no separate files are needed.
+compiled into NFSHP2-PU-Track-Converter.exe; no separate files are needed.
 
 ==============================================================================
 1. Dear ImGui 1.92.9b -- the program's window

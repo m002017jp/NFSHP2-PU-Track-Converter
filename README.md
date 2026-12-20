@@ -45,7 +45,7 @@ Drive the tracks of **Need for Speed: Porsche Unleashed** (PU; PC, 2000; *Porsch
 ![The program](images/tool-en.png)
 
 1. Close Hot Pursuit 2 and unpack the zip anywhere.
-2. Start `nfspu_tracks.exe`. It looks for both games by itself; if it does not find one, choose the folder with **Browse...**.
+2. Start `NFSHP2-PU-Track-Converter.exe`. It looks for both games by itself; if it does not find one, choose the folder with **Browse...**.
 3. Choose a track on the left and the place it takes on the right, then press **Install**. One track takes up to about half a minute.
 4. Start the game. The new track is in Track Select under its own name.
 
@@ -53,7 +53,7 @@ Drive the tracks of **Need for Speed: Porsche Unleashed** (PU; PC, 2000; *Porsch
 
 ### "Administrator rights needed"
 
-When it starts, the program checks whether Windows lets it **write to the Hot Pursuit 2 folder** and **read the Porsche Unleashed folder**. Games under `C:\Program Files (x86)` usually need administrator rights. The program then tells you which folder is the problem and offers **Restart as administrator**; nothing is changed before that. You can also right-click `nfspu_tracks.exe` and choose *Run as administrator*.
+When it starts, the program checks whether Windows lets it **write to the Hot Pursuit 2 folder** and **read the Porsche Unleashed folder**. Games under `C:\Program Files (x86)` usually need administrator rights. The program then tells you which folder is the problem and offers **Restart as administrator**; nothing is changed before that. You can also right-click `NFSHP2-PU-Track-Converter.exe` and choose *Run as administrator*.
 
 If Windows still refuses, an antivirus program (for example *Controlled folder access* in Windows Security) is probably blocking it.
 
@@ -93,6 +93,7 @@ Outside the game folder it writes one small file, `%LOCALAPPDATA%\NFSPU tracks f
 ## Good to know
 
 - **There may still be unknown bugs.** This is a pre-1.0 version: 15 tracks in four directions are a lot of road, and the backward and mirrored directions have had much less driving than the forward one. If you run into something, please [report it](../../issues).
+- **Weather mods:** the [NFSHP2 Weather Mod](https://github.com/m002017jp/NFSHP2-Weather-Mod) is made for the original tracks, and there is no special support for converted tracks yet. Some effects can look wrong or be missing on them. For converted tracks, please set **Weather** to **Default** for now.
 - Hot Pursuit 2 draws the half-transparent pictures of Porsche Unleashed (distant trees, water) with hard edges.
 - The ticker's description is in English in every game language.
 - Porsche Unleashed cars are not converted.
@@ -146,7 +147,7 @@ Third-party software in the program: [Dear ImGui](https://github.com/ocornut/img
 ![ツールの画面](images/tool-ja.png)
 
 1. Hot Pursuit 2 を終了し、zip を好きな場所に展開します。
-2. `nfspu_tracks.exe` を起動します。2 つのゲームは自動で探します。見つからないときは「参照...」でフォルダーを選んでください。
+2. `NFSHP2-PU-Track-Converter.exe` を起動します。2 つのゲームは自動で探します。見つからないときは「参照...」でフォルダーを選んでください。
 3. 左でコース、右で置き換える場所を選び、「インストール」を押します。1 コースは長くても 30 秒ほどです。
 4. ゲームを起動すると、Track Select に新しいコースが出ます。
 
@@ -184,6 +185,7 @@ Third-party software in the program: [Dear ImGui](https://github.com/ocornut/img
 
 **知っておくこと**
 - **まだ見つかっていない不具合があるかもしれません。** 1.0 より前の版で、15 コース × 4 方向のすべてを走り込めてはいません。特に逆走とミラーは正走ほど確認できていません。おかしな所があれば [Issues](../../issues) で教えてください。
+- **天候 MOD：** [NFSHP2 Weather Mod](https://github.com/m002017jp/NFSHP2-Weather-Mod) は元のコース向けに作られていて、変換したコースにはまだ対応していません。表示がおかしい、または出ない効果があります。今のところ、変換したコースでは **Weather** を **Default** にしてください。
 - Porsche Unleashed の半透明の画像（遠くの木、水面）は、Hot Pursuit 2 では輪郭がはっきり描かれます。
 - 流れる説明文は、どの言語でも英語です。Porsche Unleashed の車は変換しません。
 
@@ -231,7 +233,7 @@ Third-party software in the program: [Dear ImGui](https://github.com/ocornut/img
 ![工具畫面](images/tool-zh.png)
 
 1. 關閉 Hot Pursuit 2，把 zip 解壓縮到任何地方。
-2. 執行 `nfspu_tracks.exe`。它會自動尋找兩款遊戲；找不到時，按「瀏覽...」選擇資料夾。
+2. 執行 `NFSHP2-PU-Track-Converter.exe`。它會自動尋找兩款遊戲；找不到時，按「瀏覽...」選擇資料夾。
 3. 左邊選賽道，右邊選要取代的位置，再按「安裝」。一條賽道最多約半分鐘。
 4. 啟動遊戲，新賽道就在 Track Select 裡。
 
@@ -269,6 +271,7 @@ Third-party software in the program: [Dear ImGui](https://github.com/ocornut/img
 
 **其他說明**
 - **可能還有沒發現的 bug。** 這是 1.0 之前的版本，15 條賽道各有四種走法，沒辦法全部跑透，反向和鏡像的實際試跑又比正向少很多。遇到問題請到 [Issues](../../issues) 回報。
+- **天候 mod：** [NFSHP2 Weather Mod](https://github.com/m002017jp/NFSHP2-Weather-Mod) 是針對原版賽道製作的，目前還沒有為轉換後的賽道做特別處理，部分效果可能顯示異常或不出現。在轉換後的賽道上，請先把 **Weather** 設為 **Default**。
 - Porsche Unleashed 的半透明圖片（遠景樹木、水面）在 Hot Pursuit 2 裡邊緣會比較硬。
 - 跑馬燈的介紹在各種語言下都是英文。不會轉換 Porsche Unleashed 的車輛。
 
