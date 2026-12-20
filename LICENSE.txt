@@ -1,0 +1,39 @@
+NFSHP2 PU Track Converter
+Copyright (c) 2026 Mori
+
+This program is freeware. Its source code is not published.
+
+You may
+  - use it free of charge for personal, non-commercial purposes;
+  - pass on the complete, unmodified release archive free of charge. A link to
+    the release page is preferred, so that people get the latest version.
+
+You may not
+  - sell it, or include it in anything that is sold;
+  - pass on a modified version, or present it as your own work;
+  - remove this file or THIRD-PARTY-NOTICES.txt from the archive.
+
+The tracks it creates are built from the files of your own copies of two
+commercial games and contain data that belongs to Electronic Arts. They are
+meant for your own use on your own computer. This license gives you no right to
+publish or distribute them.
+
+Disclaimer
+  THE PROGRAM IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. TO THE EXTENT PERMITTED
+  BY LAW, THE AUTHOR IS NOT LIABLE FOR ANY DAMAGE THAT RESULTS FROM USING IT,
+  INCLUDING LOST OR CHANGED GAME FILES AND SAVED GAMES. BACK UP YOUR GAME FOLDER
+  FIRST.
+
+  This is an unofficial fan project. It is not made, endorsed or supported by
+  Electronic Arts Inc. or Dr. Ing. h.c. F. Porsche AG. Need for Speed and Hot
+  Pursuit are trademarks of Electronic Arts Inc.; Porsche is a trademark of
+  Dr. Ing. h.c. F. Porsche AG. All other names belong to their owners.
+
+  No files of either game are included. You need a legally obtained copy of both
+  games, and you are responsible for following their license agreements and the
+  laws of your country.
+
+The third-party components listed in THIRD-PARTY-NOTICES.txt have their own
+licenses, and those apply to them instead of this one.

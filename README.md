@@ -1,0 +1,290 @@
+# NFSHP2 PU Track Converter
+
+Drive the tracks of **Need for Speed: Porsche Unleashed** (PU; PC, 2000; *Porsche 2000* in Europe) in **Need for Speed: Hot Pursuit 2** (PC, 2002). The program converts the 15 tracks **from your own copies of both games** and puts them into Track Select, with name, 3-D route and picture.
+
+*日本語の説明は下にあります ・ 繁體中文說明在下方*
+
+**[Download the latest release](../../releases/latest)** — `NFSHP2-PU-Track-Converter-v0.9.9.0.zip`
+
+> [!IMPORTANT]
+> You need **both games installed**. No game files are included here, neither tracks nor pictures.
+> **Make your own backup of the game folder first** — see [Back up first](#back-up-first).
+
+![Converted tracks in Track Select](images/track-select.jpg)
+
+| | |
+|---|---|
+| ![Auvergne in Track Select](images/track-select-auvergne.jpg) | ![Monte Carlo Circuit 1 in Track Select](images/track-select-monte-carlo-circuit-1.jpg) |
+
+## What you get
+
+| Track | Length | Type | | Track | Length | Type |
+|---|---|---|---|---|---|---|
+| Alps | 10.6 km | one way | | Zone Industrielle | 10.4 km | one way |
+| Autobahn | 11.0 km | one way | | Monte Carlo Circuit 1 | 3.7 km | laps |
+| Auvergne | 11.5 km | one way | | Monte Carlo Circuit 2 | 3.6 km | laps |
+| Corsica | 8.5 km | one way | | Monte Carlo Circuit 3 | 4.0 km | laps |
+| Côte d'Azur | 8.3 km | one way | | Monte Carlo Circuit 4 | 4.9 km | laps |
+| Normandie | 9.9 km | one way | | Monte Carlo Circuit 5 | 3.6 km | laps |
+| Pyrénées | 9.2 km | one way | | Skid Pad | 1.4 km | laps |
+| Schwarzwald | 10.7 km | one way | | | | |
+
+- Track Select always has **12 places**. A converted track **takes the place of a track you choose**; you can put the original back at any time.
+- All four directions (forward, backward, and both mirrored), with grid, finish line, police, roadblocks, helicopter route, traffic, sounds, and objects you can knock over.
+- The tracks fit the limits of the original game. **No mod and no memory patch is needed.**
+
+## Requirements
+
+- 64-bit Windows 10 (version 1903 or later) or Windows 11
+- Need for Speed: Hot Pursuit 2 (PC) with its four original track folders `Alpine`, `Medit`, `Parkland` and `Tropics` — the program takes the building blocks of every converted track from them
+- Need for Speed: Porsche Unleashed / Porsche 2000 (PC). Only its files are read; the game does not have to run on your computer. If it is not installed, copy the folder `GameData\Track` from the disc and select that folder.
+- About 10 to 35 MB of disk space per track, and the same again for each version kept in the backup
+
+## How to use
+
+![The program](images/tool-en.png)
+
+1. Close Hot Pursuit 2 and unpack the zip anywhere.
+2. Start `nfspu_tracks.exe`. It looks for both games by itself; if it does not find one, choose the folder with **Browse...**.
+3. Choose a track on the left and the place it takes on the right, then press **Install**. One track takes up to about half a minute.
+4. Start the game. The new track is in Track Select under its own name.
+
+**To undo it:** select the place and press **Put the original back**. *Older states* lists every earlier version of that place.
+
+### "Administrator rights needed"
+
+When it starts, the program checks whether Windows lets it **write to the Hot Pursuit 2 folder** and **read the Porsche Unleashed folder**. Games under `C:\Program Files (x86)` usually need administrator rights. The program then tells you which folder is the problem and offers **Restart as administrator**; nothing is changed before that. You can also right-click `nfspu_tracks.exe` and choose *Run as administrator*.
+
+If Windows still refuses, an antivirus program (for example *Controlled folder access* in Windows Security) is probably blocking it.
+
+## Back up first
+
+The program saves every place before it changes it, but a program can have bugs, and other mods may change the same files. Before the first use, copy these four folders of Hot Pursuit 2 (about 160 MB) somewhere outside the game folder:
+
+`tracks` ・ `Text` ・ `actors` ・ `FrontEnd\gui`
+
+Your saved games are in `Documents\EA Games\Need For Speed Hot Pursuit 2`. The program does not touch them, but a copy does no harm.
+
+## What it changes in Hot Pursuit 2
+
+### Files
+
+| File or folder | Change |
+|---|---|
+| `tracks\PU...\` (e.g. `tracks\PUAlps`) | **new folder** for each converted track |
+| `tracks\Tracks.ini` | in the section of the chosen place: `name`, `displayName`, `trackDescrip`, `loop`, `length` |
+| `Text\text.*`, `Text\unicodeText.*` | two entries per place in every language: the track's name, and the description in the ticker (stored in an entry the PC game does not use) |
+| `actors\Tr00` ... `Tr11\Model1\model.o` | the 3-D route of the chosen place |
+| `FrontEnd\gui\GUIart.viv` | the picture of the chosen place |
+| `NFSPU track backup\` | **new folder** in the game folder: the earlier state of every place, and replaced track folders |
+
+Outside the game folder it writes one small file, `%LOCALAPPDATA%\NFSPU tracks for HP2\settings.txt` (the two folders and the language).
+
+**Never changed:** `nfshp2.exe`, the four original track folders, your saved games, the Windows registry, and everything in Porsche Unleashed. The program does not connect to the internet.
+
+### In the game
+
+- **Every mode that uses the place gets the new track**, not only Quick Race: Hot Pursuit, Championship and Be the Cop events too. They keep the original time limits and goals, so an event can become much easier, harder, or impossible to win. For the career, put the original tracks back.
+- **The replaced track is gone from the menu** until you put it back.
+- **Best times belong to the place**, not to the track: the list can still show times from the track that was there before.
+- **Multiplayer:** every player needs the same tracks in the same places.
+- Mods and tools that change the same files can overwrite each other's changes.
+
+## Good to know
+
+- **There may still be unknown bugs.** This is a pre-1.0 version: 15 tracks in four directions are a lot of road, and the backward and mirrored directions have had much less driving than the forward one. If you run into something, please [report it](../../issues).
+- Hot Pursuit 2 draws the half-transparent pictures of Porsche Unleashed (distant trees, water) with hard edges.
+- The ticker's description is in English in every game language.
+- Porsche Unleashed cars are not converted.
+
+**Found a problem?** Please open an [issue](../../issues) with the track, the direction, the time on the race clock, and a screenshot. Please do not upload game files or converted tracks.
+
+## Uninstall
+
+1. Press **Put the original back** for every place you changed.
+2. Delete the `PU...` folders in `tracks`, the folder `NFSPU track backup`, and the program.
+
+## Antivirus
+
+The program is not signed, so Windows SmartScreen may warn about an unknown publisher. Compare the SHA-256 of the zip with the one on the release page.
+
+## License and disclaimer
+
+Freeware for personal, non-commercial use — see [LICENSE.txt](LICENSE.txt). The source code is not published.
+
+- **No warranty.** You use the program at your own risk; the author is not liable for lost or changed game files or saved games.
+- **Unofficial fan project**, not made, endorsed or supported by Electronic Arts Inc. or Dr. Ing. h.c. F. Porsche AG. Need for Speed and Hot Pursuit are trademarks of Electronic Arts Inc.; Porsche is a trademark of Dr. Ing. h.c. F. Porsche AG.
+- **No game files are included.** You need a legally obtained copy of both games.
+- **Please do not share converted tracks.** They contain data from the games. Share the link to this page instead.
+
+Third-party software in the program: [Dear ImGui](https://github.com/ocornut/imgui) by Omar Cornut (MIT), with [stb](https://github.com/nothings/stb) by Sean Barrett (MIT / public domain) and the fonts ProggyClean by Tristan Grimmer and ProggyForever by Disco Hello and Tristan Grimmer (MIT). Full texts: [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
+
+---
+
+## 日本語
+
+**Need for Speed: Porsche Unleashed**（PU。PC、2000 年。ヨーロッパ版は *Porsche 2000*）のコースを **Need for Speed: Hot Pursuit 2**（PC、2002 年）で走れるようにするツールです。**お手持ちの 2 つのゲームのファイルから** 15 コースを変換し、名前・3D ルート・画像付きで Track Select に入れます。
+
+**[最新版をダウンロード](../../releases/latest)**
+
+> **2 つのゲームが両方必要です。** コースや画像などのゲームのファイルは一切含まれていません。
+> **最初にゲームフォルダーをご自身でバックアップしてください**（下記）。
+
+**特長**
+- Track Select の場所は **12 か所**のままです。変換したコースは**選んだコースと入れ替わります**。元のコースにはいつでも戻せます。
+- 4 方向（正走・逆走・それぞれのミラー）、スタート位置、ゴール、警察、検問、ヘリのルート、一般車、音、倒せる物に対応しています。
+- 元のゲームのメモリ上限に収まるように作られます。**MOD やメモリのパッチは不要です。**
+
+**必要なもの**
+- 64 ビット版 Windows 10（バージョン 1903 以降）または Windows 11
+- Hot Pursuit 2（PC 版）。元からあるコースのフォルダー `Alpine`・`Medit`・`Parkland`・`Tropics` が必要です（変換の部品として使います）。
+- Porsche Unleashed / Porsche 2000（PC 版）。ファイルを読むだけなので、ゲームが起動しなくてもかまいません。インストールしていない場合は、ディスクの `GameData\Track` フォルダーをコピーして、そのフォルダーを選んでください。
+- 1 コースあたり約 10～35 MB の空き容量（バックアップに残る版ごとに同じ量が必要です）
+
+### 使い方
+
+![ツールの画面](images/tool-ja.png)
+
+1. Hot Pursuit 2 を終了し、zip を好きな場所に展開します。
+2. `nfspu_tracks.exe` を起動します。2 つのゲームは自動で探します。見つからないときは「参照...」でフォルダーを選んでください。
+3. 左でコース、右で置き換える場所を選び、「インストール」を押します。1 コースは長くても 30 秒ほどです。
+4. ゲームを起動すると、Track Select に新しいコースが出ます。
+
+**元に戻すには：** 場所を選んで「元に戻す」を押します。「ほかのバックアップ」から以前の状態も選べます。
+
+**「管理者権限が必要です」と出たら：** 起動時に、Hot Pursuit 2 のフォルダーに書き込めるか、Porsche Unleashed のフォルダーを読めるかを調べます。`C:\Program Files (x86)` の下にあるゲームでは、ふつう管理者権限が必要です。問題のあるフォルダーが表示されるので「管理者として再起動」を押してください。それまでファイルは変更されません。それでも拒否される場合は、ウイルス対策ソフト（Windows セキュリティの「コントロールされたフォルダー アクセス」など）が原因かもしれません。
+
+### 先にバックアップを
+
+ツールは変更前の状態を自動で保存しますが、不具合がないとは限らず、ほかの MOD が同じファイルを変えることもあります。初めて使う前に、Hot Pursuit 2 の次の 4 つのフォルダー（約 160 MB）をゲームフォルダーの外にコピーしてください。
+
+`tracks` ・ `Text` ・ `actors` ・ `FrontEnd\gui`
+
+セーブデータは `ドキュメント\EA Games\Need For Speed Hot Pursuit 2` にあります。ツールは変更しません。
+
+### Hot Pursuit 2 で変わるもの
+
+| ファイル・フォルダー | 変更内容 |
+|---|---|
+| `tracks\PU...\`（例：`tracks\PUAlps`） | 変換したコースごとの**新しいフォルダー** |
+| `tracks\Tracks.ini` | 選んだ場所の `name`・`displayName`・`trackDescrip`・`loop`・`length` |
+| `Text\text.*`、`Text\unicodeText.*` | 各言語で 1 か所につき 2 項目：コース名と、流れる説明文（PC 版では使われていない項目に入れます） |
+| `actors\Tr00`～`Tr11\Model1\model.o` | 選んだ場所の 3D ルート |
+| `FrontEnd\gui\GUIart.viv` | 選んだ場所の画像 |
+| `NFSPU track backup\` | ゲームフォルダー内の**新しいフォルダー**：変更前の状態と、入れ替えたコースのフォルダー |
+
+ゲームフォルダーの外には `%LOCALAPPDATA%\NFSPU tracks for HP2\settings.txt`（2 つのフォルダーと言語の設定）だけを書きます。`nfshp2.exe`、元の 4 つのコースフォルダー、セーブデータ、レジストリ、Porsche Unleashed のファイルは**変更しません**。インターネットにも接続しません。
+
+**ゲームへの影響**
+- **その場所を使うすべてのモードが新しいコースになります**（Quick Race だけでなく、Hot Pursuit・Championship・Be the Cop のイベントも）。制限時間や目標は元のままなので、とても簡単になったり、難しくなったり、クリアできなくなることがあります。キャリアを進めるときは元のコースに戻してください。
+- 入れ替えられたコースは、元に戻すまでメニューに出ません。
+- ベストタイムは「場所」ごとに記録されるので、前のコースの記録が残って見えることがあります。
+- マルチプレイヤーでは、全員が同じ場所に同じコースを入れる必要があります。
+- 同じファイルを変更する MOD やツールとは、お互いの変更を上書きすることがあります。
+
+**知っておくこと**
+- **まだ見つかっていない不具合があるかもしれません。** 1.0 より前の版で、15 コース × 4 方向のすべてを走り込めてはいません。特に逆走とミラーは正走ほど確認できていません。おかしな所があれば [Issues](../../issues) で教えてください。
+- Porsche Unleashed の半透明の画像（遠くの木、水面）は、Hot Pursuit 2 では輪郭がはっきり描かれます。
+- 流れる説明文は、どの言語でも英語です。Porsche Unleashed の車は変換しません。
+
+**不具合の報告：** [Issues](../../issues) に、コース名・方向・レースの時間・スクリーンショットを書いてください。ゲームのファイルや変換したコースはアップロードしないでください。
+
+**アンインストール：** 変更した場所をすべて「元に戻す」で戻してから、`tracks` の `PU...` フォルダー、`NFSPU track backup` フォルダー、ツール本体を削除します。
+
+**ウイルス対策ソフト：** 署名のないプログラムなので、Windows SmartScreen の警告が出ることがあります。zip の SHA-256 をリリースページの値と照合してください。
+
+### ライセンスと免責事項
+
+個人の非営利の利用に限り無料です（[LICENSE.txt](LICENSE.txt)、英語）。ソースコードは公開していません。
+
+- **無保証です。** ご自身の責任でお使いください。ゲームのファイルやセーブデータの破損・消失について、作者は責任を負いません。
+- **非公式のファンプロジェクト**です。Electronic Arts Inc. および Dr. Ing. h.c. F. Porsche AG とは関係ありません。Need for Speed と Hot Pursuit は Electronic Arts Inc. の商標、Porsche は Dr. Ing. h.c. F. Porsche AG の商標です。
+- **ゲームのファイルは含まれていません。** 正規に入手した 2 つのゲームが必要です。
+- **変換したコースは配布しないでください。** ゲームのデータが含まれています。代わりにこのページのリンクを共有してください。
+
+使用しているサードパーティ製ソフトウェア：Dear ImGui（MIT）、stb（MIT / パブリックドメイン）、フォント ProggyClean と ProggyForever（MIT）。全文は [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) にあります。
+
+---
+
+## 繁體中文
+
+讓你在 **Need for Speed: Hot Pursuit 2**（PC，2002）裡開 **Need for Speed: Porsche Unleashed**（PU；PC，2000；歐洲版叫 *Porsche 2000*）的賽道。這個工具會**從你自己的兩款遊戲檔案**轉換 15 條賽道，並把名稱、3D 路線和圖片一起放進 Track Select。
+
+**[下載最新版](../../releases/latest)**
+
+> **兩款遊戲都要有。** 這裡不包含任何遊戲檔案，沒有賽道，也沒有圖片。
+> **使用前請先自行備份遊戲資料夾**（見下方）。
+
+**特色**
+- Track Select 固定只有 **12 個位置**。轉換後的賽道會**取代你選的那一條**，隨時可以還原。
+- 支援四種走法（正向、反向，以及兩者的鏡像），起跑位置、終點、警察、路障、直升機路線、一般車輛、音效和可撞倒的物件都有。
+- 賽道大小符合原版遊戲的記憶體上限，**不需要 mod，也不需要記憶體修補程式**。
+
+**需求**
+- 64 位元 Windows 10（1903 版以後）或 Windows 11
+- Hot Pursuit 2（PC 版），而且要有原版的四個賽道資料夾 `Alpine`、`Medit`、`Parkland`、`Tropics`（轉換時要用到裡面的零件）
+- Porsche Unleashed / Porsche 2000（PC 版）。工具只讀取檔案，遊戲本身不必能執行。沒有安裝的話，可以把光碟裡的 `GameData\Track` 資料夾複製出來，再選那個資料夾。
+- 每條賽道約需 10～35 MB 空間，備份裡保留的每個版本也各需要這麼多
+
+### 使用方法
+
+![工具畫面](images/tool-zh.png)
+
+1. 關閉 Hot Pursuit 2，把 zip 解壓縮到任何地方。
+2. 執行 `nfspu_tracks.exe`。它會自動尋找兩款遊戲；找不到時，按「瀏覽...」選擇資料夾。
+3. 左邊選賽道，右邊選要取代的位置，再按「安裝」。一條賽道最多約半分鐘。
+4. 啟動遊戲，新賽道就在 Track Select 裡。
+
+**還原：** 選擇位置後按「還原成原版」。「其他備份」可以選更早的狀態。
+
+**出現「需要系統管理員權限」時：** 工具啟動時會檢查能不能寫入 Hot Pursuit 2 資料夾、能不能讀取 Porsche Unleashed 資料夾。遊戲裝在 `C:\Program Files (x86)` 底下時，通常需要系統管理員權限。工具會指出是哪個資料夾，按「以系統管理員身分重新啟動」即可；在那之前不會改動任何檔案。如果還是被拒絕，可能是防毒軟體擋住了（例如 Windows 安全性的「受控資料夾存取權」）。
+
+### 請先備份
+
+工具在修改前會自動保存原本的狀態，但程式難免有問題，其他 mod 也可能改到同樣的檔案。第一次使用前，請把 Hot Pursuit 2 的這四個資料夾（約 160 MB）複製到遊戲資料夾以外的地方：
+
+`tracks` ・ `Text` ・ `actors` ・ `FrontEnd\gui`
+
+遊戲存檔在 `文件\EA Games\Need For Speed Hot Pursuit 2`，工具不會動它，想一起備份也可以。
+
+### 會改變 Hot Pursuit 2 的哪些東西
+
+| 檔案或資料夾 | 改變 |
+|---|---|
+| `tracks\PU...\`（例如 `tracks\PUAlps`） | 每條轉換賽道的**新資料夾** |
+| `tracks\Tracks.ini` | 所選位置的 `name`、`displayName`、`trackDescrip`、`loop`、`length` |
+| `Text\text.*`、`Text\unicodeText.*` | 每種語言、每個位置各兩個項目：賽道名稱，以及跑馬燈裡的介紹（放在 PC 版用不到的項目） |
+| `actors\Tr00`～`Tr11\Model1\model.o` | 所選位置的 3D 路線 |
+| `FrontEnd\gui\GUIart.viv` | 所選位置的圖片 |
+| `NFSPU track backup\` | 遊戲資料夾裡的**新資料夾**：每個位置原本的狀態，以及被換下來的賽道資料夾 |
+
+遊戲資料夾以外只會寫入 `%LOCALAPPDATA%\NFSPU tracks for HP2\settings.txt`（兩個資料夾的位置與語言）。`nfshp2.exe`、原版的四個賽道資料夾、遊戲存檔、Windows 登錄檔，以及 Porsche Unleashed 的所有檔案都**不會改動**。工具也不會連上網路。
+
+**對遊戲的影響**
+- **所有用到那個位置的模式都會換成新賽道**，不只 Quick Race，Hot Pursuit、Championship 和 Be the Cop 的賽事也一樣。時間限制和目標維持原本的設定，所以可能變得很簡單、很難，甚至無法過關。要玩生涯模式，請先還原成原版賽道。
+- 被取代的賽道在還原之前不會出現在選單裡。
+- 最佳成績是跟著「位置」記錄的，所以可能還會看到前一條賽道的成績。
+- 多人連線時，每個人都要在同樣的位置安裝同樣的賽道。
+- 會修改同樣檔案的 mod 或工具，可能會互相覆蓋。
+
+**其他說明**
+- **可能還有沒發現的 bug。** 這是 1.0 之前的版本，15 條賽道各有四種走法，沒辦法全部跑透，反向和鏡像的實際試跑又比正向少很多。遇到問題請到 [Issues](../../issues) 回報。
+- Porsche Unleashed 的半透明圖片（遠景樹木、水面）在 Hot Pursuit 2 裡邊緣會比較硬。
+- 跑馬燈的介紹在各種語言下都是英文。不會轉換 Porsche Unleashed 的車輛。
+
+**回報問題：** 請到 [Issues](../../issues) 寫下賽道、方向、比賽時間，並附上截圖。請不要上傳遊戲檔案或轉換後的賽道。
+
+**移除：** 把改過的位置都按「還原成原版」，再刪除 `tracks` 裡的 `PU...` 資料夾、`NFSPU track backup` 資料夾，以及工具本身。
+
+**防毒軟體：** 本程式沒有數位簽章，Windows SmartScreen 可能會警告。請用發佈頁上的 SHA-256 核對 zip。
+
+### 授權與免責聲明
+
+個人非商業用途免費使用，條款見 [LICENSE.txt](LICENSE.txt)（英文）。不提供原始碼。
+
+- **不提供任何保證。** 使用風險由你自行承擔，遊戲檔案或存檔若損毀或遺失，作者不負責任。
+- **這是非官方的玩家作品**，與 Electronic Arts Inc. 及 Dr. Ing. h.c. F. Porsche AG 無關。Need for Speed 與 Hot Pursuit 是 Electronic Arts Inc. 的商標，Porsche 是 Dr. Ing. h.c. F. Porsche AG 的商標。
+- **不包含任何遊戲檔案。** 你需要有合法取得的兩款遊戲。
+- **請不要散布轉換後的賽道**，裡面含有遊戲的資料。想分享的話，請分享這個頁面的連結。
+
+使用的第三方軟體：Dear ImGui（MIT）、stb（MIT／公有領域）、ProggyClean 與 ProggyForever 字型（MIT）。完整條文見 [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt)。
