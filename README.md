@@ -4,7 +4,7 @@ Drive the tracks of **Need for Speed: Porsche Unleashed** (PU; PC, 2000; *Porsch
 
 *日本語の説明は下にあります ・ 繁體中文說明在下方*
 
-**[Download the latest release](../../releases/latest)** — `NFSHP2-PU-Track-Converter-v0.9.9.4.zip`
+**[Download the latest release](../../releases/latest)** — `NFSHP2-PU-Track-Converter-v0.9.9.5.zip`
 
 > [!IMPORTANT]
 > You need **both games installed**. No game files are included here, neither tracks nor pictures.
@@ -113,7 +113,7 @@ Outside the game folder it writes one small file, `%LOCALAPPDATA%\NFSPU tracks f
 
 **Found a problem?** Please open an [issue](../../issues) with the track, the direction, the time on the race clock, and a screenshot. Please do not upload game files or converted tracks.
 
-The program writes no log. For a report, it can leave its checking files in the converted track's folder: set the environment variable `NFSHP2_PU_CONVERTER_DIAGNOSTICS=1` before you start it.
+By default, the program writes no log file; if something goes wrong, it tells you in its window. For a report, you can have it leave extra checking files in the converted track's folder: set the environment variable `NFSHP2_PU_CONVERTER_DIAGNOSTICS=1` before you start it.
 
 ## Uninstall
 
@@ -213,7 +213,7 @@ Third-party software in the program: [Dear ImGui](https://github.com/ocornut/img
 - Porsche Unleashed の半透明の画像（遠くの木、水面）は、Hot Pursuit 2 では輪郭がはっきり描かれます。
 - 流れる説明文は、どの言語でも英語です。Porsche Unleashed の車は変換しません。
 
-**不具合の報告：** [Issues](../../issues) に、コース名・方向・レースの時間・スクリーンショットを書いてください。ゲームのファイルや変換したコースはアップロードしないでください。ツールはログを書きません。報告用に、確認用のファイルを変換したコースのフォルダーに残せます：起動する前に環境変数 `NFSHP2_PU_CONVERTER_DIAGNOSTICS=1` を設定してください。
+**不具合の報告：** [Issues](../../issues) に、コース名・方向・レースの時間・スクリーンショットを書いてください。ゲームのファイルや変換したコースはアップロードしないでください。通常、ツールはログファイルを書きません。問題があればウィンドウに表示します。報告用に、追加の確認用ファイルを変換したコースのフォルダーに残すこともできます：起動する前に環境変数 `NFSHP2_PU_CONVERTER_DIAGNOSTICS=1` を設定してください。
 
 **アンインストール：** 追加したコースをすべて「取り除く」で、置き換えた場所をすべて「元に戻す」で戻してから、`tracks` の `PU...` フォルダー、`NFSPU track backup` フォルダー、ツール本体を削除します。
 
@@ -308,7 +308,7 @@ Third-party software in the program: [Dear ImGui](https://github.com/ocornut/img
 - Porsche Unleashed 的半透明圖片（遠景樹木、水面）在 Hot Pursuit 2 裡邊緣會比較硬。
 - 跑馬燈的介紹在各種語言下都是英文。不會轉換 Porsche Unleashed 的車輛。
 
-**回報問題：** 請到 [Issues](../../issues) 寫下賽道、方向、比賽時間，並附上截圖。請不要上傳遊戲檔案或轉換後的賽道。工具不會寫 log。回報問題時，可以讓它把檢查用的檔案留在轉換後的賽道資料夾：啟動前設定環境變數 `NFSHP2_PU_CONVERTER_DIAGNOSTICS=1`。
+**回報問題：** 請到 [Issues](../../issues) 寫下賽道、方向、比賽時間，並附上截圖。請不要上傳遊戲檔案或轉換後的賽道。工具預設不會寫入 log 檔，有問題時會直接顯示在視窗裡。回報問題時，可以讓它在轉換後的賽道資料夾裡另外留下檢查用的檔案：啟動前設定環境變數 `NFSHP2_PU_CONVERTER_DIAGNOSTICS=1`。
 
 **移除：** 把加入的賽道都按「移除」、取代過的位置都按「還原成原版」，再刪除 `tracks` 裡的 `PU...` 資料夾、`NFSPU track backup` 資料夾，以及工具本身。
 
