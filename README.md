@@ -1,10 +1,10 @@
 # NFSHP2 PU Track Converter
 
-Drive the tracks of **Need for Speed: Porsche Unleashed** (PU; PC, 2000; *Porsche 2000* in Europe) in **Need for Speed: Hot Pursuit 2** (PC, 2002). The program converts the 15 tracks **from your own copies of both games** and puts them into Track Select, with name, 3-D route and picture.
+Drive the tracks of **Need for Speed: Porsche Unleashed** (PU; PC, 2000; *Porsche 2000* in Europe) in **Need for Speed: Hot Pursuit 2** (PC, 2002). The program converts the 15 tracks **from your own copies of both games** and puts them into Track Select, with name, 3-D route and picture. It can also convert **custom tracks** made for Porsche Unleashed.
 
 *日本語の説明は下にあります ・ 繁體中文說明在下方*
 
-**[Download the latest release](../../releases/latest)** — `NFSHP2-PU-Track-Converter-v0.9.9.5.zip`
+**[Download the latest release](../../releases/latest)** — `NFSHP2-PU-Track-Converter-v0.9.9.6.zip`
 
 > [!IMPORTANT]
 > You need **both games installed**. No game files are included here, neither tracks nor pictures.
@@ -30,17 +30,18 @@ Drive the tracks of **Need for Speed: Porsche Unleashed** (PU; PC, 2000; *Porsch
 | Schwarzwald | 10.7 km | one way | | | | |
 
 - **Two ways to put a track in:**
-  - **Add after the twelve** (new in 0.9.9.2): the track gets one of the places 13 to 32, and **the 12 original tracks stay**. Track Select shows these places only with the [NFSHP2 Track Slots Mod](https://github.com/m002017jp/NFSHP2-TrackSlots-Mod).
+  - **Add after the twelve**: the track gets one of the places 13 to 32, and **the 12 original tracks stay**. Track Select shows these places only with the [NFSHP2 Track Slots Mod](https://github.com/m002017jp/NFSHP2-TrackSlots-Mod). You can add **several tracks at once**.
   - **Replace a place**: the track **takes the place of one of the 12 tracks**, with no other mod. You can put the original back at any time.
 - All four directions (forward, backward, and both mirrored), with grid, finish line, police, roadblocks, helicopter route, traffic, sounds, and objects you can knock over.
-- The tracks fit the limits of the original game. **No memory patch is needed.**
+- The 15 tracks fit the limits of the original game. **No memory patch is needed.**
+- **Custom tracks** (new in 0.9.9.6), large ones too: see [Custom tracks](#custom-tracks).
 
 ## Requirements
 
 - 64-bit Windows 10 (version 1903 or later) or Windows 11
 - Need for Speed: Hot Pursuit 2 (PC) with its four original track folders `Alpine`, `Medit`, `Parkland` and `Tropics` — the program takes the building blocks of every converted track from them
 - Need for Speed: Porsche Unleashed / Porsche 2000 (PC). Only its files are read; the game does not have to run on your computer. If it is not installed, copy the folder `GameData\Track` from the disc and select that folder.
-- About 10 to 35 MB of disk space per track, and the same again for each version kept in the backup
+- About 10 to 35 MB of disk space per track (a large custom track needs more), and the same again for each version kept in the backup
 
 ## How to use
 
@@ -49,13 +50,29 @@ Drive the tracks of **Need for Speed: Porsche Unleashed** (PU; PC, 2000; *Porsch
 1. Close Hot Pursuit 2 and unpack the zip anywhere.
 2. Start `NFSHP2-PU-Track-Converter.exe`. It looks for both games by itself; if it does not find one, choose the folder with **Browse...**.
 3. Choose a track on the left, then one of the two ways on the right. One track takes up to about half a minute.
-   - **Add after the twelve:** press **Add**. The track gets the next free place, 13 to 32. Install the [NFSHP2 Track Slots Mod](https://github.com/m002017jp/NFSHP2-TrackSlots-Mod) as well, or Track Select will not show it.
+   - **Add after the twelve:** press **Add**. The track gets the next free place, 13 to 32. To add several tracks, tick them first; **Select all** ticks the whole list. Install the [NFSHP2 Track Slots Mod](https://github.com/m002017jp/NFSHP2-TrackSlots-Mod) as well, or Track Select will not show it.
    - **Replace a place:** choose one of the 12 places, then press **Install**.
 4. Start the game. The new track is in Track Select under its own name.
 
 **To undo it:** *Add after the twelve*: select the track and press **Take it out**; the tracks after it move up one place. *Replace a place*: select the place and press **Put the original back**; *Older states* lists every earlier version of that place.
 
 ![Add after the twelve](images/tool-add-en.png)
+
+### Custom tracks
+
+The program can also convert custom tracks made for Porsche Unleashed. Not every custom track works; some can have holes, missing objects or no menu picture.
+
+1. Unpack the custom track into a folder of its own. It needs a `manifest.json` that names its files, or a `.crp` file and a `.fsh` file with the same name.
+2. Press **Add custom tracks...** and choose that folder, or the folder that holds several of them. Tracks in the `CustomTracks` folder of Porsche Unleashed are found without this step.
+3. The track is now in the list on the left. Convert it like the others.
+
+**Large tracks:** some custom tracks need more memory than Hot Pursuit 2 gives a track. They are orange in the list, and the program asks before it converts them.
+- A large track can only be added **after the twelve**, not in a place of the original 12.
+- It needs the [NFSHP2 Track Slots Mod](https://github.com/m002017jp/NFSHP2-TrackSlots-Mod) **1.0.0.0 or newer**, which gives the game more memory. **Without that mod, do not start a race on a large track.**
+- While a large track is installed, the game uses more memory in every race. Start the game with `nfshp2_laa.exe`, made by the [NFSHP2 LAA Patcher](https://github.com/m002017jp/NFSHP2-LAA-Patcher).
+- Converting one can take a few minutes.
+
+Custom tracks belong to their authors. Please follow their terms, and do not share converted tracks.
 
 ### "Administrator rights needed"
 
@@ -105,11 +122,11 @@ Outside the game folder it writes one small file, `%LOCALAPPDATA%\NFSPU tracks f
 
 ## Good to know
 
-- **There may still be unknown bugs.** This is a pre-1.0 version: 15 tracks in four directions are a lot of road, and the backward and mirrored directions have had much less driving than the forward one. If you run into something, please [report it](../../issues).
+- **There may still be unknown bugs.** This is a pre-1.0 version: 15 tracks in four directions, and any number of custom ones, are a lot of road, and the backward and mirrored directions have had much less driving than the forward one. If you run into something, please [report it](../../issues).
 - **Weather mods:** the [NFSHP2 Weather Mod](https://github.com/m002017jp/NFSHP2-Weather-Mod) is made for the original tracks, and there is no special support for converted tracks yet. Some effects can look wrong or be missing on them. For converted tracks, please set **Weather** to **Default** for now.
 - Hot Pursuit 2 draws the half-transparent pictures of Porsche Unleashed (distant trees, water) with hard edges.
 - The ticker's description is in English in every game language.
-- Porsche Unleashed cars are not converted.
+- This program converts tracks only. For the cars, see the [NFSHP2 PU Car Converter](https://github.com/m002017jp/NFSHP2-PU-Car-Converter).
 
 **Found a problem?** Please open an [issue](../../issues) with the track, the direction, the time on the race clock, and a screenshot. Please do not upload game files or converted tracks.
 
@@ -139,7 +156,7 @@ Third-party software in the program: [Dear ImGui](https://github.com/ocornut/img
 
 ## 日本語
 
-**Need for Speed: Porsche Unleashed**（PU。PC、2000 年。ヨーロッパ版は *Porsche 2000*）のコースを **Need for Speed: Hot Pursuit 2**（PC、2002 年）で走れるようにするツールです。**お手持ちの 2 つのゲームのファイルから** 15 コースを変換し、名前・3D ルート・画像付きで Track Select に入れます。
+**Need for Speed: Porsche Unleashed**（PU。PC、2000 年。ヨーロッパ版は *Porsche 2000*）のコースを **Need for Speed: Hot Pursuit 2**（PC、2002 年）で走れるようにするツールです。**お手持ちの 2 つのゲームのファイルから** 15 コースを変換し、名前・3D ルート・画像付きで Track Select に入れます。Porsche Unleashed 用の**自作コース**も変換できます。
 
 **[最新版をダウンロード](../../releases/latest)**
 
@@ -148,16 +165,17 @@ Third-party software in the program: [Dear ImGui](https://github.com/ocornut/img
 
 **特長**
 - **入れ方は 2 通り：**
-  - **12 コースの後に追加**（0.9.9.2 から）：13～32 番目の場所に入り、**元の 12 コースはそのまま**です。Track Select に出すには [NFSHP2 Track Slots Mod](https://github.com/m002017jp/NFSHP2-TrackSlots-Mod) が必要です。
+  - **12 コースの後に追加**：13～32 番目の場所に入り、**元の 12 コースはそのまま**です。Track Select に出すには [NFSHP2 Track Slots Mod](https://github.com/m002017jp/NFSHP2-TrackSlots-Mod) が必要です。**複数のコースをまとめて追加**できます。
   - **場所を置き換える**：**12 コースのうち選んだ 1 つと入れ替わります**。ほかの MOD は不要で、元のコースにはいつでも戻せます。
 - 4 方向（正走・逆走・それぞれのミラー）、スタート位置、ゴール、警察、検問、ヘリのルート、一般車、音、倒せる物に対応しています。
-- 元のゲームのメモリ上限に収まるように作られます。**メモリのパッチは不要です。**
+- 15 コースは元のゲームのメモリー上限に収まるように作られます。**メモリーのパッチは不要です。**
+- **自作コース**（0.9.9.6 から）：大きなコースにも対応しています。[自作コース](#自作コース)をご覧ください。
 
 **必要なもの**
 - 64 ビット版 Windows 10（バージョン 1903 以降）または Windows 11
 - Hot Pursuit 2（PC 版）。元からあるコースのフォルダー `Alpine`・`Medit`・`Parkland`・`Tropics` が必要です（変換の部品として使います）。
 - Porsche Unleashed / Porsche 2000（PC 版）。ファイルを読むだけなので、ゲームが起動しなくてもかまいません。インストールしていない場合は、ディスクの `GameData\Track` フォルダーをコピーして、そのフォルダーを選んでください。
-- 1 コースあたり約 10～35 MB の空き容量（バックアップに残る版ごとに同じ量が必要です）
+- 1 コースあたり約 10～35 MB の空き容量（大きな自作コースはさらに必要です。バックアップに残る版ごとに同じ量が必要です）
 
 ### 使い方
 
@@ -166,13 +184,29 @@ Third-party software in the program: [Dear ImGui](https://github.com/ocornut/img
 1. Hot Pursuit 2 を終了し、zip を好きな場所に展開します。
 2. `NFSHP2-PU-Track-Converter.exe` を起動します。2 つのゲームは自動で探します。見つからないときは「参照...」でフォルダーを選んでください。
 3. 左でコースを選び、右で 2 つの方法のどちらかを選びます。1 コースは長くても 30 秒ほどです。
-   - **12 コースの後に追加：**「追加」を押します。13～32 番目の空いている場所に入ります。[NFSHP2 Track Slots Mod](https://github.com/m002017jp/NFSHP2-TrackSlots-Mod) も入れないと Track Select に出ません。
+   - **12 コースの後に追加：**「追加」を押します。13～32 番目の空いている場所に入ります。まとめて追加するときは、先にチェックを付けます（「すべて選択」で全部に付きます）。[NFSHP2 Track Slots Mod](https://github.com/m002017jp/NFSHP2-TrackSlots-Mod) も入れないと Track Select に出ません。
    - **場所を置き換える：** 12 か所から 1 つ選び、「インストール」を押します。
 4. ゲームを起動すると、Track Select に新しいコースが出ます。
 
 **元に戻すには：**「12 コースの後に追加」では、コースを選んで「取り除く」を押します（後ろのコースが 1 つずつ前に詰まります）。「場所を置き換える」では、場所を選んで「元に戻す」を押します。「ほかのバックアップ」から以前の状態も選べます。
 
 ![12 コースの後に追加](images/tool-add-ja.png)
+
+### 自作コース
+
+Porsche Unleashed 用に作られた自作コースも変換できます。すべての自作コースが使えるわけではなく、穴があいたり、物やメニューの画像が出なかったりすることがあります。
+
+1. 自作コースを専用のフォルダーに展開します。ファイル名を書いた `manifest.json`、または同じ名前の `.crp` と `.fsh` が必要です。
+2. 「自作コースを追加...」を押し、そのフォルダー（または複数のコースが入っているフォルダー）を選びます。Porsche Unleashed の `CustomTracks` フォルダーにあるコースは、自動で見つかります。
+3. 左の一覧に出たら、ほかのコースと同じように変換します。
+
+**大きなコース：** Hot Pursuit 2 がコースに使えるメモリーを超える自作コースもあります。一覧ではオレンジ色で表示され、変換の前に確認が出ます。
+- 「12 コースの後に追加」だけで使えます。元の 12 か所とは置き換えられません。
+- ゲームのメモリーを増やす [NFSHP2 Track Slots Mod](https://github.com/m002017jp/NFSHP2-TrackSlots-Mod) の **1.0.0.0 以降**が必要です。**この MOD がないときは、大きなコースでレースを始めないでください。**
+- 大きなコースを入れている間は、どのレースでもメモリー使用量が増えます。[NFSHP2 LAA Patcher](https://github.com/m002017jp/NFSHP2-LAA-Patcher) で作った `nfshp2_laa.exe` で起動してください。
+- 変換に数分かかることがあります。
+
+自作コースの権利は作者にあります。作者の条件に従い、変換したコースは配布しないでください。
 
 **「管理者権限が必要です」と出たら：** 起動時に、Hot Pursuit 2 のフォルダーに書き込めるか、Porsche Unleashed のフォルダーを読めるかを調べます。`C:\Program Files (x86)` の下にあるゲームでは、ふつう管理者権限が必要です。問題のあるフォルダーが表示されるので「管理者として再起動」を押してください。それまでファイルは変更されません。それでも拒否される場合は、ウイルス対策ソフト（Windows セキュリティの「コントロールされたフォルダー アクセス」など）が原因かもしれません。
 
@@ -208,10 +242,10 @@ Third-party software in the program: [Dear ImGui](https://github.com/ocornut/img
 - 同じファイルを変更する MOD やツールとは、お互いの変更を上書きすることがあります。
 
 **知っておくこと**
-- **まだ見つかっていない不具合があるかもしれません。** 1.0 より前の版で、15 コース × 4 方向のすべてを走り込めてはいません。特に逆走とミラーは正走ほど確認できていません。おかしな所があれば [Issues](../../issues) で教えてください。
+- **まだ見つかっていない不具合があるかもしれません。** 1.0 より前の版で、15 コース × 4 方向や、さまざまな自作コースのすべてを走り込めてはいません。特に逆走とミラーは正走ほど確認できていません。おかしな所があれば [Issues](../../issues) で教えてください。
 - **天候 MOD：** [NFSHP2 Weather Mod](https://github.com/m002017jp/NFSHP2-Weather-Mod) は元のコース向けに作られていて、変換したコースにはまだ対応していません。表示がおかしい、または出ない効果があります。今のところ、変換したコースでは **Weather** を **Default** にしてください。
 - Porsche Unleashed の半透明の画像（遠くの木、水面）は、Hot Pursuit 2 では輪郭がはっきり描かれます。
-- 流れる説明文は、どの言語でも英語です。Porsche Unleashed の車は変換しません。
+- 流れる説明文は、どの言語でも英語です。このツールが変換するのはコースだけです。車には [NFSHP2 PU Car Converter](https://github.com/m002017jp/NFSHP2-PU-Car-Converter) があります。
 
 **不具合の報告：** [Issues](../../issues) に、コース名・方向・レースの時間・スクリーンショットを書いてください。ゲームのファイルや変換したコースはアップロードしないでください。通常、ツールはログファイルを書きません。問題があればウィンドウに表示します。報告用に、追加の確認用ファイルを変換したコースのフォルダーに残すこともできます：起動する前に環境変数 `NFSHP2_PU_CONVERTER_DIAGNOSTICS=1` を設定してください。
 
@@ -234,7 +268,7 @@ Third-party software in the program: [Dear ImGui](https://github.com/ocornut/img
 
 ## 繁體中文
 
-讓你在 **Need for Speed: Hot Pursuit 2**（PC，2002）裡開 **Need for Speed: Porsche Unleashed**（PU；PC，2000；歐洲版叫 *Porsche 2000*）的賽道。這個工具會**從你自己的兩款遊戲檔案**轉換 15 條賽道，並把名稱、3D 路線和圖片一起放進 Track Select。
+讓你在 **Need for Speed: Hot Pursuit 2**（PC，2002）裡開 **Need for Speed: Porsche Unleashed**（PU；PC，2000；歐洲版叫 *Porsche 2000*）的賽道。這個工具會**從你自己的兩款遊戲檔案**轉換 15 條賽道，並把名稱、3D 路線和圖片一起放進 Track Select。也可以轉換玩家為 Porsche Unleashed 製作的**自製賽道**。
 
 **[下載最新版](../../releases/latest)**
 
@@ -243,16 +277,17 @@ Third-party software in the program: [Dear ImGui](https://github.com/ocornut/img
 
 **特色**
 - **兩種放法：**
-  - **加在 12 條之後**（0.9.9.2 新增）：賽道放在第 13～32 個位置，**原版 12 條都保留**。要有 [NFSHP2 Track Slots Mod](https://github.com/m002017jp/NFSHP2-TrackSlots-Mod)，Track Select 才會顯示這些位置。
+  - **加在 12 條之後**：賽道放在第 13～32 個位置，**原版 12 條都保留**。要有 [NFSHP2 Track Slots Mod](https://github.com/m002017jp/NFSHP2-TrackSlots-Mod)，Track Select 才會顯示這些位置。可以**一次加入好幾條**。
   - **取代一個位置**：賽道**取代 12 條中你選的那一條**，不需要其他 mod，隨時可以還原。
 - 支援四種走法（正向、反向，以及兩者的鏡像），起跑位置、終點、警察、路障、直升機路線、一般車輛、音效和可撞倒的物件都有。
-- 賽道大小符合原版遊戲的記憶體上限，**不需要記憶體修補程式**。
+- 15 條賽道都符合原版遊戲的記憶體上限，**不需要記憶體修補程式**。
+- **自製賽道**（0.9.9.6 新增）：也支援大型賽道，請看[自製賽道](#自製賽道)。
 
 **需求**
 - 64 位元 Windows 10（1903 版以後）或 Windows 11
 - Hot Pursuit 2（PC 版），而且要有原版的四個賽道資料夾 `Alpine`、`Medit`、`Parkland`、`Tropics`（轉換時要用到裡面的零件）
 - Porsche Unleashed / Porsche 2000（PC 版）。工具只讀取檔案，遊戲本身不必能執行。沒有安裝的話，可以把光碟裡的 `GameData\Track` 資料夾複製出來，再選那個資料夾。
-- 每條賽道約需 10～35 MB 空間，備份裡保留的每個版本也各需要這麼多
+- 每條賽道約需 10～35 MB 空間（大型自製賽道需要更多），備份裡保留的每個版本也各需要這麼多
 
 ### 使用方法
 
@@ -261,13 +296,29 @@ Third-party software in the program: [Dear ImGui](https://github.com/ocornut/img
 1. 關閉 Hot Pursuit 2，把 zip 解壓縮到任何地方。
 2. 執行 `NFSHP2-PU-Track-Converter.exe`。它會自動尋找兩款遊戲；找不到時，按「瀏覽...」選擇資料夾。
 3. 左邊選賽道，右邊選兩種方式之一。一條賽道最多約半分鐘。
-   - **加在 12 條之後：** 按「加入」，賽道會放在第 13～32 個位置中下一個空的位置。也要安裝 [NFSHP2 Track Slots Mod](https://github.com/m002017jp/NFSHP2-TrackSlots-Mod)，否則 Track Select 不會顯示。
+   - **加在 12 條之後：** 按「加入」，賽道會放在第 13～32 個位置中下一個空的位置。要一次加入好幾條，請先勾選（「全選」會勾選整個清單）。也要安裝 [NFSHP2 Track Slots Mod](https://github.com/m002017jp/NFSHP2-TrackSlots-Mod)，否則 Track Select 不會顯示。
    - **取代一個位置：** 從 12 個位置選一個，再按「安裝」。
 4. 啟動遊戲，新賽道就在 Track Select 裡。
 
 **還原：**「加在 12 條之後」：選擇賽道後按「移除」，後面的賽道會往前補一格。「取代一個位置」：選擇位置後按「還原成原版」，「其他備份」可以選更早的狀態。
 
 ![加在 12 條之後](images/tool-add-zh.png)
+
+### 自製賽道
+
+也可以轉換玩家為 Porsche Unleashed 製作的賽道。不是每條自製賽道都能用，有些可能會有破洞、缺少物件或沒有選單圖片。
+
+1. 把自製賽道解壓縮到獨立的資料夾。裡面要有寫明檔案名稱的 `manifest.json`，或同名的 `.crp` 和 `.fsh`。
+2. 按「加入自製賽道...」，選擇那個資料夾，或放了好幾條自製賽道的資料夾。放在 Porsche Unleashed 的 `CustomTracks` 資料夾裡的賽道會自動找到。
+3. 賽道出現在左邊的清單後，轉換方式和其他賽道相同。
+
+**大型賽道：** 有些自製賽道需要的記憶體，超過 Hot Pursuit 2 能給賽道的上限。這種賽道在清單裡是橘色，轉換前工具會先詢問。
+- 只能「加在 12 條之後」，不能取代原本的 12 個位置。
+- 需要 [NFSHP2 Track Slots Mod](https://github.com/m002017jp/NFSHP2-TrackSlots-Mod) **1.0.0.0 或更新的版本**，由它替遊戲擴大記憶體。**沒有這個 mod 時，請不要在大型賽道開始比賽。**
+- 只要裝著大型賽道，遊戲在每場比賽都會多用一些記憶體。請用 [NFSHP2 LAA Patcher](https://github.com/m002017jp/NFSHP2-LAA-Patcher) 做出的 `nfshp2_laa.exe` 啟動遊戲。
+- 轉換可能需要幾分鐘。
+
+自製賽道的權利屬於作者，請遵守作者的條件，也不要散布轉換後的賽道。
 
 **出現「需要系統管理員權限」時：** 工具啟動時會檢查能不能寫入 Hot Pursuit 2 資料夾、能不能讀取 Porsche Unleashed 資料夾。遊戲裝在 `C:\Program Files (x86)` 底下時，通常需要系統管理員權限。工具會指出是哪個資料夾，按「以系統管理員身分重新啟動」即可；在那之前不會改動任何檔案。如果還是被拒絕，可能是防毒軟體擋住了（例如 Windows 安全性的「受控資料夾存取權」）。
 
@@ -303,10 +354,10 @@ Third-party software in the program: [Dear ImGui](https://github.com/ocornut/img
 - 會修改同樣檔案的 mod 或工具，可能會互相覆蓋。
 
 **其他說明**
-- **可能還有沒發現的 bug。** 這是 1.0 之前的版本，15 條賽道各有四種走法，沒辦法全部跑透，反向和鏡像的實際試跑又比正向少很多。遇到問題請到 [Issues](../../issues) 回報。
+- **可能還有沒發現的 bug。** 這是 1.0 之前的版本，15 條賽道各有四種走法，再加上各種自製賽道，沒辦法全部跑透，反向和鏡像的實際試跑又比正向少很多。遇到問題請到 [Issues](../../issues) 回報。
 - **天候 mod：** [NFSHP2 Weather Mod](https://github.com/m002017jp/NFSHP2-Weather-Mod) 是針對原版賽道製作的，目前還沒有為轉換後的賽道做特別處理，部分效果可能顯示異常或不出現。在轉換後的賽道上，請先把 **Weather** 設為 **Default**。
 - Porsche Unleashed 的半透明圖片（遠景樹木、水面）在 Hot Pursuit 2 裡邊緣會比較硬。
-- 跑馬燈的介紹在各種語言下都是英文。不會轉換 Porsche Unleashed 的車輛。
+- 跑馬燈的介紹在各種語言下都是英文。這個工具只轉換賽道，車輛請用 [NFSHP2 PU Car Converter](https://github.com/m002017jp/NFSHP2-PU-Car-Converter)。
 
 **回報問題：** 請到 [Issues](../../issues) 寫下賽道、方向、比賽時間，並附上截圖。請不要上傳遊戲檔案或轉換後的賽道。工具預設不會寫入 log 檔，有問題時會直接顯示在視窗裡。回報問題時，可以讓它在轉換後的賽道資料夾裡另外留下檢查用的檔案：啟動前設定環境變數 `NFSHP2_PU_CONVERTER_DIAGNOSTICS=1`。
 
